@@ -11,6 +11,7 @@ on:
     - cron: "20 6 * * *"
     - cron: "20 10 * * *"
     - cron: "20 14 * * *"
+  workflow_dispatch: {}
 
 # OLD NELPOWER SCHEDULE 
 # "today" is computed in Beijing time (Asia/Shanghai). We run several times a
@@ -28,17 +29,15 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read
 
 concurrency:
   group: daily-update
   cancel-in-progress: false
 
 jobs:
-  build-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
@@ -67,5 +66,37 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+
+  # deploy-pages lists artifacts with no retry. In the same job as the upload
+  # that list often returns nothing for a fraction of a second, which failed
+  # the run even though the artifact had just been finalized. A later job, plus
+  # a poll, waits until the artifact API actually shows github-pages.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Wait until the Pages artifact is listed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 12); do
+            count="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" \
+              --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length')"
+            echo "attempt ${attempt}: visible github-pages artifacts=${count}"
+            if [ "${count}" = "1" ]; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "github-pages artifact was not listed for this run" >&2
+          exit 1
+
       - id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          # Default is 10 minutes. One run stayed in updating_pages until that
+          # deadline and was aborted.
+          timeout: 1200000
