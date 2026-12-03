@@ -1,103 +1,7 @@
 {
-  "generated": "2026-12-03",
-  "today": "2026-12-03",
+  "generated": "2026-12-04",
+  "today": "2026-12-04",
   "events": [
-    {
-      "date": "2026-12-03",
-      "category": "earnings",
-      "title": "SentinelOne Earnings",
-      "importance": 2,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [
-        "S"
-      ],
-      "watch": "AI software ARR, NRR, platform expansion, valuation",
-      "source_url": "https://finance.yahoo.com/quote/S",
-      "meta": {
-        "ticker": "S",
-        "subsector": "AI software / security / data",
-        "date_confirmed": true,
-        "eps_estimate": 0.09135,
-        "revenue_estimate": 310192610.0,
-        "revenue_currency": "USD",
-        "last_quarter": "2026-07-31",
-        "last_eps_actual": 0.08,
-        "last_eps_estimate": 0.07183
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "category": "earnings",
-      "title": "UiPath Earnings",
-      "importance": 2,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [
-        "PATH"
-      ],
-      "watch": "AI software ARR, NRR, platform expansion, valuation",
-      "source_url": "https://finance.yahoo.com/quote/PATH",
-      "meta": {
-        "ticker": "PATH",
-        "subsector": "AI software / security / data",
-        "date_confirmed": true,
-        "eps_estimate": 0.19161,
-        "revenue_estimate": 443019490.0,
-        "revenue_currency": "USD",
-        "last_quarter": "2026-07-31",
-        "last_eps_actual": 0.15,
-        "last_eps_estimate": 0.14766
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "category": "earnings",
-      "title": "Samsara Earnings",
-      "importance": 2,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [
-        "IOT"
-      ],
-      "watch": "AI software ARR, NRR, platform expansion, valuation",
-      "source_url": "https://finance.yahoo.com/quote/IOT",
-      "meta": {
-        "ticker": "IOT",
-        "subsector": "AI software / security / data",
-        "date_confirmed": true,
-        "eps_estimate": 0.18847,
-        "revenue_estimate": 515198900.0,
-        "revenue_currency": "USD",
-        "last_quarter": "2026-07-31",
-        "last_eps_actual": 0.2,
-        "last_eps_estimate": 0.15704
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "category": "earnings",
-      "title": "Guidewire Earnings",
-      "importance": 2,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [
-        "GWRE"
-      ],
-      "watch": "AI software ARR, NRR, platform expansion, valuation",
-      "source_url": "https://finance.yahoo.com/quote/GWRE",
-      "meta": {
-        "ticker": "GWRE",
-        "subsector": "AI software / security / data",
-        "date_confirmed": true,
-        "eps_estimate": 0.722,
-        "revenue_estimate": 376330290.0,
-        "revenue_currency": "USD",
-        "last_quarter": "2026-07-31",
-        "last_eps_actual": 0.99,
-        "last_eps_estimate": 0.93849
-      }
-    },
     {
       "date": "2026-12-04",
       "category": "macro",
@@ -150,8 +54,8 @@
         "ticker": "AVGO",
         "subsector": "AI semiconductors",
         "date_confirmed": true,
-        "eps_estimate": 3.83018,
-        "revenue_estimate": 34906205760.0,
+        "eps_estimate": 3.82793,
+        "revenue_estimate": 34892389970.0,
         "revenue_currency": "USD",
         "last_quarter": "2026-07-31",
         "last_eps_actual": 3.32,
@@ -282,8 +186,8 @@
         "ticker": "MU",
         "subsector": "AI semiconductors",
         "date_confirmed": true,
-        "eps_estimate": 38.24639,
-        "revenue_estimate": 61756168190.0,
+        "eps_estimate": 38.19019,
+        "revenue_estimate": 61685378370.0,
         "revenue_currency": "USD",
         "last_quarter": "2026-08-31",
         "last_eps_actual": 33.42,
