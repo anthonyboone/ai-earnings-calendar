@@ -1,31 +1,7 @@
 {
-  "generated": "2026-12-08",
-  "today": "2026-12-08",
+  "generated": "2026-12-09",
+  "today": "2026-12-09",
   "events": [
-    {
-      "date": "2026-12-08",
-      "category": "earnings",
-      "title": "Synopsys Earnings",
-      "importance": 2,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [
-        "SNPS"
-      ],
-      "watch": "Design activity, AI chip design demand",
-      "source_url": "https://finance.yahoo.com/quote/SNPS",
-      "meta": {
-        "ticker": "SNPS",
-        "subsector": "EDA / chip design",
-        "date_confirmed": true,
-        "eps_estimate": 4.13227,
-        "revenue_estimate": 2563072130.0,
-        "revenue_currency": "USD",
-        "last_quarter": "2026-07-31",
-        "last_eps_actual": 3.91,
-        "last_eps_estimate": 3.67334
-      }
-    },
     {
       "date": "2026-12-09",
       "category": "earnings",
