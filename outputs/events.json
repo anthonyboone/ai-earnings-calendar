@@ -1,43 +1,7 @@
 {
-  "generated": "2026-12-10",
-  "today": "2026-12-10",
+  "generated": "2026-12-11",
+  "today": "2026-12-11",
   "events": [
-    {
-      "date": "2026-12-10",
-      "category": "earnings",
-      "title": "Ciena Earnings",
-      "importance": 3,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [
-        "CIEN"
-      ],
-      "watch": "Optical comms/CPO, AI-era bandwidth demand, network equipment orders",
-      "source_url": "https://finance.yahoo.com/quote/CIEN",
-      "meta": {
-        "ticker": "CIEN",
-        "subsector": "Networking / optical",
-        "date_confirmed": true,
-        "eps_estimate": 2.07665,
-        "revenue_estimate": 1759664870.0,
-        "revenue_currency": "USD",
-        "last_quarter": "2026-07-31",
-        "last_eps_actual": 2.11,
-        "last_eps_estimate": 1.72756
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "category": "macro",
-      "title": "CPI Inflation Data (Nov)",
-      "importance": 3,
-      "end_date": "",
-      "time_et": "08:30",
-      "tickers": [],
-      "watch": "Next day enters FOMC blackout period for decision week; last major inflation data of the year",
-      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-      "meta": {}
-    },
     {
       "date": "2026-12-11",
       "category": "index",
@@ -66,8 +30,8 @@
         "ticker": "ORCL",
         "subsector": "Hyperscale / cloud",
         "date_confirmed": true,
-        "eps_estimate": 1.88839,
-        "revenue_estimate": 21325430780.0,
+        "eps_estimate": 1.88895,
+        "revenue_estimate": 21320372610.0,
         "revenue_currency": "USD",
         "last_quarter": "2026-08-31",
         "last_eps_actual": 1.92,
@@ -90,8 +54,8 @@
         "ticker": "MU",
         "subsector": "AI semiconductors",
         "date_confirmed": true,
-        "eps_estimate": 38.26467,
-        "revenue_estimate": 61916689830.0,
+        "eps_estimate": 38.28258,
+        "revenue_estimate": 61941998650.0,
         "revenue_currency": "USD",
         "last_quarter": "2026-08-31",
         "last_eps_actual": 33.42,
@@ -175,7 +139,7 @@
         "subsector": "AI semiconductors",
         "date_confirmed": true,
         "eps_estimate": 5.1641,
-        "revenue_estimate": 1707801676350.0,
+        "revenue_estimate": 1710372945580.0,
         "revenue_currency": "TWD",
         "last_quarter": "2026-09-30",
         "last_eps_actual": 4.6,
