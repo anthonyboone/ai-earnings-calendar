@@ -1,19 +1,7 @@
 {
-  "generated": "2026-12-11",
-  "today": "2026-12-11",
+  "generated": "2026-12-12",
+  "today": "2026-12-12",
   "events": [
-    {
-      "date": "2026-12-11",
-      "category": "index",
-      "title": "Russell Reconstitution (Dec, Semi-Annual)",
-      "importance": 2,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [],
-      "watch": "Effective after close, massive passive rebalancing at the closing cross, small-cap volume spikes; shifted to semi-annual (June & Dec) starting 2026",
-      "source_url": "https://www.lseg.com/en/ftse-russell/russell-reconstitution",
-      "meta": {}
-    },
     {
       "date": "2026-12-14",
       "category": "earnings",
@@ -30,8 +18,8 @@
         "ticker": "ORCL",
         "subsector": "Hyperscale / cloud",
         "date_confirmed": true,
-        "eps_estimate": 1.88895,
-        "revenue_estimate": 21320372610.0,
+        "eps_estimate": 1.88956,
+        "revenue_estimate": 21315473520.0,
         "revenue_currency": "USD",
         "last_quarter": "2026-08-31",
         "last_eps_actual": 1.92,
@@ -54,7 +42,7 @@
         "ticker": "MU",
         "subsector": "AI semiconductors",
         "date_confirmed": true,
-        "eps_estimate": 38.28258,
+        "eps_estimate": 38.2881,
         "revenue_estimate": 61941998650.0,
         "revenue_currency": "USD",
         "last_quarter": "2026-08-31",
@@ -157,6 +145,30 @@
       "watch": "Monthly options expire, potential end-of-day volatility",
       "source_url": "",
       "meta": {}
+    },
+    {
+      "date": "2027-01-26",
+      "category": "earnings",
+      "title": "Seagate Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "STX"
+      ],
+      "watch": "HBM/storage pricing & supply, AI-driven demand",
+      "source_url": "https://finance.yahoo.com/quote/STX",
+      "meta": {
+        "ticker": "STX",
+        "subsector": "Memory / storage (AI)",
+        "date_confirmed": true,
+        "eps_estimate": 9.27225,
+        "revenue_estimate": 4822736120.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 7.68,
+        "last_eps_estimate": 7.43062
+      }
     }
   ]
 }
