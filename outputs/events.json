@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13",
-  "today": "2026-12-13",
+  "generated": "2026-12-14",
+  "today": "2026-12-14",
   "events": [
     {
       "date": "2026-12-14",
@@ -408,6 +408,102 @@
         "last_quarter": "2026-09-30",
         "last_eps_actual": 0.48,
         "last_eps_estimate": 0.45114
+      }
+    },
+    {
+      "date": "2027-01-28",
+      "category": "earnings",
+      "title": "Intel Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "INTC"
+      ],
+      "watch": "AI chip revenue, data center demand, custom ASIC, next quarter guidance",
+      "source_url": "https://finance.yahoo.com/quote/INTC",
+      "meta": {
+        "ticker": "INTC",
+        "subsector": "AI semiconductors",
+        "date_confirmed": true,
+        "eps_estimate": 0.24892,
+        "revenue_estimate": 15617554360.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.52,
+        "last_eps_estimate": 0.3991
+      }
+    },
+    {
+      "date": "2027-01-28",
+      "category": "earnings",
+      "title": "KLA Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "KLAC"
+      ],
+      "watch": "Equipment orders, WFE capex, exports to China",
+      "source_url": "https://finance.yahoo.com/quote/KLAC",
+      "meta": {
+        "ticker": "KLAC",
+        "subsector": "Semiconductor equipment",
+        "date_confirmed": true,
+        "eps_estimate": 1.4492,
+        "revenue_estimate": 4720182520.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 1.22,
+        "last_eps_estimate": 1.17822
+      }
+    },
+    {
+      "date": "2027-01-28",
+      "category": "earnings",
+      "title": "Western Digital Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "WDC"
+      ],
+      "watch": "HBM/storage pricing & supply, AI-driven demand",
+      "source_url": "https://finance.yahoo.com/quote/WDC",
+      "meta": {
+        "ticker": "WDC",
+        "subsector": "Memory / storage (AI)",
+        "date_confirmed": true,
+        "eps_estimate": 5.87341,
+        "revenue_estimate": 5126915500.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 4.64,
+        "last_eps_estimate": 4.0978
+      }
+    },
+    {
+      "date": "2027-01-28",
+      "category": "earnings",
+      "title": "Apple Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "AAPL"
+      ],
+      "watch": "AI feature rollout, user adoption & monetization",
+      "source_url": "https://finance.yahoo.com/quote/AAPL",
+      "meta": {
+        "ticker": "AAPL",
+        "subsector": "Consumer / platform AI",
+        "date_confirmed": true,
+        "eps_estimate": 2.91638,
+        "revenue_estimate": 156576228620.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 2.1,
+        "last_eps_estimate": 1.98483
       }
     }
   ]
