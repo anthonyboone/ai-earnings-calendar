@@ -38,8 +38,16 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # A hung yfinance download would otherwise hold the runner for 6 hours and
+    # block the next scheduled runs behind the concurrency group.
+    timeout-minutes: 20
     steps:
+      # Check out the branch tip, not the SHA the run was queued at: a run that
+      # waited behind another one would otherwise start from a commit that is
+      # already behind and its push would be rejected.
       - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref }}
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -74,9 +82,12 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    # Room for both 20-minute deploy-pages attempts plus the wait; a normal
+    # deploy takes a few minutes.
+    timeout-minutes: 45
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy_retry.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - name: Wait until the Pages artifact is listed
         env:
@@ -94,9 +105,24 @@ jobs:
           echo "github-pages artifact was not listed for this run" >&2
           exit 1
 
+      # Pages sometimes creates the deployment and then reports
+      # "Deployment failed, try again later" (seen on trump-company-tracker
+      # 2026-12-05 and 2026-12-06). Try once more after a minute; a second
+      # failure still fails the run.
       - id: deployment
         uses: actions/deploy-pages@v5
+        continue-on-error: true
         with:
           # Default is 10 minutes. One run stayed in updating_pages until that
           # deadline and was aborted.
+          timeout: 1200000
+
+      - name: Wait before retrying the deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - id: deploy_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        with:
           timeout: 1200000
