@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15",
-  "today": "2026-12-15",
+  "generated": "2026-12-16",
+  "today": "2026-12-16",
   "events": [
     {
       "date": "2026-12-17",
@@ -103,7 +103,7 @@
         "subsector": "AI semiconductors",
         "date_confirmed": true,
         "eps_estimate": 5.1641,
-        "revenue_estimate": 1710372945580.0,
+        "revenue_estimate": 1711755995810.0,
         "revenue_currency": "TWD",
         "last_quarter": "2026-09-30",
         "last_eps_actual": 4.6,
