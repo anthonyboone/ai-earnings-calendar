@@ -1,31 +1,7 @@
 {
-  "generated": "2026-12-17",
-  "today": "2026-12-17",
+  "generated": "2026-12-18",
+  "today": "2026-12-18",
   "events": [
-    {
-      "date": "2026-12-17",
-      "category": "earnings",
-      "title": "Micron Technology Earnings",
-      "importance": 3,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [
-        "MU"
-      ],
-      "watch": "AI chip revenue, data center demand, custom ASIC, next quarter guidance",
-      "source_url": "https://finance.yahoo.com/quote/MU",
-      "meta": {
-        "ticker": "MU",
-        "subsector": "AI semiconductors",
-        "date_confirmed": true,
-        "eps_estimate": 38.44403,
-        "revenue_estimate": 62160857510.0,
-        "revenue_currency": "USD",
-        "last_quarter": "2026-08-31",
-        "last_eps_actual": 33.42,
-        "last_eps_estimate": 31.81801
-      }
-    },
     {
       "date": "2026-12-18",
       "category": "options",
@@ -480,6 +456,78 @@
         "last_quarter": "2026-09-30",
         "last_eps_actual": 2.1,
         "last_eps_estimate": 1.98483
+      }
+    },
+    {
+      "date": "2027-02-01",
+      "category": "earnings",
+      "title": "Rambus Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "RMBS"
+      ],
+      "watch": "AI chip revenue, data center demand, custom ASIC, next quarter guidance",
+      "source_url": "https://finance.yahoo.com/quote/RMBS",
+      "meta": {
+        "ticker": "RMBS",
+        "subsector": "AI semiconductors",
+        "date_confirmed": true,
+        "eps_estimate": 0.87429,
+        "revenue_estimate": 231600000.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.84,
+        "last_eps_estimate": 0.78833
+      }
+    },
+    {
+      "date": "2027-02-01",
+      "category": "earnings",
+      "title": "Fabrinet Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "FN"
+      ],
+      "watch": "Optical comms/CPO, AI-era bandwidth demand, network equipment orders",
+      "source_url": "https://finance.yahoo.com/quote/FN",
+      "meta": {
+        "ticker": "FN",
+        "subsector": "Networking / optical",
+        "date_confirmed": true,
+        "eps_estimate": 4.85567,
+        "revenue_estimate": 1626742000.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 4.34,
+        "last_eps_estimate": 4.19677
+      }
+    },
+    {
+      "date": "2027-02-01",
+      "category": "earnings",
+      "title": "Palantir Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "PLTR"
+      ],
+      "watch": "AI software ARR, NRR, platform expansion, valuation",
+      "source_url": "https://finance.yahoo.com/quote/PLTR",
+      "meta": {
+        "ticker": "PLTR",
+        "subsector": "AI software / security / data",
+        "date_confirmed": true,
+        "eps_estimate": 0.52294,
+        "revenue_estimate": 2674889040.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.44,
+        "last_eps_estimate": 0.40585
       }
     }
   ]
