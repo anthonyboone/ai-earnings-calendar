@@ -1,31 +1,7 @@
 {
-  "generated": "2026-12-18",
-  "today": "2026-12-18",
+  "generated": "2026-12-19",
+  "today": "2026-12-19",
   "events": [
-    {
-      "date": "2026-12-18",
-      "category": "options",
-      "title": "Quad Witching (Quarterly Derivatives Expiry)",
-      "importance": 3,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [],
-      "watch": "Index futures/options and single-stock options expire same day, expect huge volume and erratic end-of-day moves",
-      "source_url": "",
-      "meta": {}
-    },
-    {
-      "date": "2026-12-18",
-      "category": "index",
-      "title": "S&P 500 / MidCap Quarterly Rebalance",
-      "importance": 2,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [],
-      "watch": "S&P quarterly rebalance effective today; passive buying for new additions, huge closing cross volume",
-      "source_url": "https://www.spglobal.com/spdji/en/governance/methodology/",
-      "meta": {}
-    },
     {
       "date": "2026-12-23",
       "category": "macro",
@@ -528,6 +504,150 @@
         "last_quarter": "2026-09-30",
         "last_eps_actual": 0.44,
         "last_eps_estimate": 0.40585
+      }
+    },
+    {
+      "date": "2027-02-02",
+      "category": "earnings",
+      "title": "AMD Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "AMD"
+      ],
+      "watch": "AI chip revenue, data center demand, custom ASIC, next quarter guidance",
+      "source_url": "https://finance.yahoo.com/quote/AMD",
+      "meta": {
+        "ticker": "AMD",
+        "subsector": "AI semiconductors",
+        "date_confirmed": true,
+        "eps_estimate": 2.93236,
+        "revenue_estimate": 17056738549.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 2.09,
+        "last_eps_estimate": 1.94529
+      }
+    },
+    {
+      "date": "2027-02-02",
+      "category": "earnings",
+      "title": "Lumentum Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "LITE"
+      ],
+      "watch": "Optical comms/CPO, AI-era bandwidth demand, network equipment orders",
+      "source_url": "https://finance.yahoo.com/quote/LITE",
+      "meta": {
+        "ticker": "LITE",
+        "subsector": "Networking / optical",
+        "date_confirmed": true,
+        "eps_estimate": 6.03752,
+        "revenue_estimate": 1597910740.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 4.57,
+        "last_eps_estimate": 4.22394
+      }
+    },
+    {
+      "date": "2027-02-02",
+      "category": "earnings",
+      "title": "Super Micro Computer Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "SMCI"
+      ],
+      "watch": "AI server orders & revenue, power/cooling demand",
+      "source_url": "https://finance.yahoo.com/quote/SMCI",
+      "meta": {
+        "ticker": "SMCI",
+        "subsector": "Servers / power / cooling",
+        "date_confirmed": true,
+        "eps_estimate": 1.78109,
+        "revenue_estimate": 20453681600.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 1.81,
+        "last_eps_estimate": 1.23458
+      }
+    },
+    {
+      "date": "2027-02-02",
+      "category": "earnings",
+      "title": "Eaton Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "ETN"
+      ],
+      "watch": "AI server orders & revenue, power/cooling demand",
+      "source_url": "https://finance.yahoo.com/quote/ETN",
+      "meta": {
+        "ticker": "ETN",
+        "subsector": "Servers / power / cooling",
+        "date_confirmed": true,
+        "eps_estimate": 4.144,
+        "revenue_estimate": 8807776420.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 3.68,
+        "last_eps_estimate": 3.5483
+      }
+    },
+    {
+      "date": "2027-02-02",
+      "category": "earnings",
+      "title": "Powell Industries Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "POWL"
+      ],
+      "watch": "AI server orders & revenue, power/cooling demand",
+      "source_url": "https://finance.yahoo.com/quote/POWL",
+      "meta": {
+        "ticker": "POWL",
+        "subsector": "Servers / power / cooling",
+        "date_confirmed": true,
+        "eps_estimate": 1.38781,
+        "revenue_estimate": 323233200.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 2.23,
+        "last_eps_estimate": 1.55567
+      }
+    },
+    {
+      "date": "2027-02-02",
+      "category": "earnings",
+      "title": "Qualys Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "QLYS"
+      ],
+      "watch": "AI software ARR, NRR, platform expansion, valuation",
+      "source_url": "https://finance.yahoo.com/quote/QLYS",
+      "meta": {
+        "ticker": "QLYS",
+        "subsector": "AI software / security / data",
+        "date_confirmed": true,
+        "eps_estimate": 2.08113,
+        "revenue_estimate": 192143230.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 2.12,
+        "last_eps_estimate": 1.95569
       }
     }
   ]
