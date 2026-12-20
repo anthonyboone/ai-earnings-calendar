@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20",
-  "today": "2026-12-20",
+  "generated": "2026-12-21",
+  "today": "2026-12-21",
   "events": [
     {
       "date": "2026-12-23",
@@ -864,6 +864,246 @@
         "last_quarter": "2026-09-30",
         "last_eps_actual": 0.63,
         "last_eps_estimate": 0.50778
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "title": "Monolithic Power Systems Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "MPWR"
+      ],
+      "watch": "AI chip revenue, data center demand, custom ASIC, next quarter guidance",
+      "source_url": "https://finance.yahoo.com/quote/MPWR",
+      "meta": {
+        "ticker": "MPWR",
+        "subsector": "AI semiconductors",
+        "date_confirmed": true,
+        "eps_estimate": 9.41935,
+        "revenue_estimate": 1353822690.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 8.19,
+        "last_eps_estimate": 7.74983
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "title": "Power Integrations Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "POWI"
+      ],
+      "watch": "AI chip revenue, data center demand, custom ASIC, next quarter guidance",
+      "source_url": "https://finance.yahoo.com/quote/POWI",
+      "meta": {
+        "ticker": "POWI",
+        "subsector": "AI semiconductors",
+        "date_confirmed": true,
+        "eps_estimate": 0.424,
+        "revenue_estimate": 122000000.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.46,
+        "last_eps_estimate": 0.415
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "title": "MACOM Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "MTSI"
+      ],
+      "watch": "AI chip revenue, data center demand, custom ASIC, next quarter guidance",
+      "source_url": "https://finance.yahoo.com/quote/MTSI",
+      "meta": {
+        "ticker": "MTSI",
+        "subsector": "AI semiconductors",
+        "date_confirmed": true,
+        "eps_estimate": 2.25023,
+        "revenue_estimate": 455190150.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 2.09,
+        "last_eps_estimate": 1.99954
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "title": "ASE Technology Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "ASX"
+      ],
+      "watch": "AI chip revenue, data center demand, custom ASIC, next quarter guidance",
+      "source_url": "https://finance.yahoo.com/quote/ASX",
+      "meta": {
+        "ticker": "ASX",
+        "subsector": "AI semiconductors",
+        "date_confirmed": true,
+        "eps_estimate": 0.45253,
+        "revenue_estimate": 261024939150.0,
+        "revenue_currency": "TWD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": NaN,
+        "last_eps_estimate": 0.35599
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "title": "Entegris Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "ENTG"
+      ],
+      "watch": "Equipment orders, WFE capex, exports to China",
+      "source_url": "https://finance.yahoo.com/quote/ENTG",
+      "meta": {
+        "ticker": "ENTG",
+        "subsector": "Semiconductor equipment",
+        "date_confirmed": true,
+        "eps_estimate": 1.36803,
+        "revenue_estimate": 1043594590.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 1.23,
+        "last_eps_estimate": 1.02424
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "title": "Aehr Test Systems Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "AEHR"
+      ],
+      "watch": "Equipment orders, WFE capex, exports to China",
+      "source_url": "https://finance.yahoo.com/quote/AEHR",
+      "meta": {
+        "ticker": "AEHR",
+        "subsector": "Semiconductor equipment",
+        "date_confirmed": true,
+        "eps_estimate": 0.21833,
+        "revenue_estimate": 37200000.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.28,
+        "last_eps_estimate": 0.12667
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "title": "Amazon Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "AMZN"
+      ],
+      "watch": "Cloud growth, AI capex, AI monetization",
+      "source_url": "https://finance.yahoo.com/quote/AMZN",
+      "meta": {
+        "ticker": "AMZN",
+        "subsector": "Hyperscale / cloud",
+        "date_confirmed": true,
+        "eps_estimate": 2.49111,
+        "revenue_estimate": 245001670860.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 1.89,
+        "last_eps_estimate": 1.95787
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "title": "IREN Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "IREN"
+      ],
+      "watch": "GPU compute supply, customer concentration, contract backlog",
+      "source_url": "https://finance.yahoo.com/quote/IREN",
+      "meta": {
+        "ticker": "IREN",
+        "subsector": "AI cloud / GPU",
+        "date_confirmed": true,
+        "eps_estimate": -1.315,
+        "revenue_estimate": 284601290.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": -0.26596,
+        "last_eps_estimate": -0.665
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "title": "Atlassian Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "TEAM"
+      ],
+      "watch": "AI software ARR, NRR, platform expansion, valuation",
+      "source_url": "https://finance.yahoo.com/quote/TEAM",
+      "meta": {
+        "ticker": "TEAM",
+        "subsector": "AI software / security / data",
+        "date_confirmed": true,
+        "eps_estimate": 1.35624,
+        "revenue_estimate": 1833098130.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 1.65,
+        "last_eps_estimate": 1.42578
+      }
+    },
+    {
+      "date": "2027-02-04",
+      "category": "earnings",
+      "title": "Fortinet Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "FTNT"
+      ],
+      "watch": "AI software ARR, NRR, platform expansion, valuation",
+      "source_url": "https://finance.yahoo.com/quote/FTNT",
+      "meta": {
+        "ticker": "FTNT",
+        "subsector": "AI software / security / data",
+        "date_confirmed": true,
+        "eps_estimate": 0.94007,
+        "revenue_estimate": 2200298890.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.91,
+        "last_eps_estimate": 0.85848
       }
     }
   ]
