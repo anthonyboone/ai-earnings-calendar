@@ -1,19 +1,7 @@
 {
-  "generated": "2026-12-23",
-  "today": "2026-12-23",
+  "generated": "2026-12-24",
+  "today": "2026-12-24",
   "events": [
-    {
-      "date": "2026-12-23",
-      "category": "macro",
-      "title": "PCE Price Index (Nov)",
-      "importance": 2,
-      "end_date": "",
-      "time_et": "08:30",
-      "tickers": [],
-      "watch": "Fed's preferred inflation measure, impacts rate cut timing",
-      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
-      "meta": {}
-    },
     {
       "date": "2027-01-07",
       "category": "earnings",
