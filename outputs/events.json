@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24",
-  "today": "2026-12-24",
+  "generated": "2026-12-25",
+  "today": "2026-12-25",
   "events": [
     {
       "date": "2027-01-07",
@@ -1116,6 +1116,102 @@
         "last_quarter": "2026-09-30",
         "last_eps_actual": 1.52,
         "last_eps_estimate": 1.39521
+      }
+    },
+    {
+      "date": "2027-02-08",
+      "category": "earnings",
+      "title": "Lattice Semiconductor Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "LSCC"
+      ],
+      "watch": "AI chip revenue, data center demand, custom ASIC, next quarter guidance",
+      "source_url": "https://finance.yahoo.com/quote/LSCC",
+      "meta": {
+        "ticker": "LSCC",
+        "subsector": "AI semiconductors",
+        "date_confirmed": true,
+        "eps_estimate": 0.84276,
+        "revenue_estimate": 335173230.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.72,
+        "last_eps_estimate": 0.55379
+      }
+    },
+    {
+      "date": "2027-02-08",
+      "category": "earnings",
+      "title": "Amkor Technology Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "AMKR"
+      ],
+      "watch": "Equipment orders, WFE capex, exports to China",
+      "source_url": "https://finance.yahoo.com/quote/AMKR",
+      "meta": {
+        "ticker": "AMKR",
+        "subsector": "Semiconductor equipment",
+        "date_confirmed": true,
+        "eps_estimate": 0.7202,
+        "revenue_estimate": 1955339280.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.76,
+        "last_eps_estimate": 0.78441
+      }
+    },
+    {
+      "date": "2027-02-08",
+      "category": "earnings",
+      "title": "Ichor Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "ICHR"
+      ],
+      "watch": "Equipment orders, WFE capex, exports to China",
+      "source_url": "https://finance.yahoo.com/quote/ICHR",
+      "meta": {
+        "ticker": "ICHR",
+        "subsector": "Semiconductor equipment",
+        "date_confirmed": true,
+        "eps_estimate": 0.69875,
+        "revenue_estimate": 355303500.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.63,
+        "last_eps_estimate": 0.45375
+      }
+    },
+    {
+      "date": "2027-02-08",
+      "category": "earnings",
+      "title": "Dynatrace Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "DT"
+      ],
+      "watch": "AI software ARR, NRR, platform expansion, valuation",
+      "source_url": "https://finance.yahoo.com/quote/DT",
+      "meta": {
+        "ticker": "DT",
+        "subsector": "AI software / security / data",
+        "date_confirmed": true,
+        "eps_estimate": 0.44288,
+        "revenue_estimate": 594592460.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.54,
+        "last_eps_estimate": 0.49116
       }
     }
   ]
