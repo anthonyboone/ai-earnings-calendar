@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26",
-  "today": "2026-12-26",
+  "generated": "2026-12-27",
+  "today": "2026-12-27",
   "events": [
     {
       "date": "2027-01-07",
@@ -1308,6 +1308,150 @@
         "last_quarter": "2026-09-30",
         "last_eps_actual": 0.35,
         "last_eps_estimate": 0.4641
+      }
+    },
+    {
+      "date": "2027-02-10",
+      "category": "earnings",
+      "title": "GlobalFoundries Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "GFS"
+      ],
+      "watch": "AI chip revenue, data center demand, custom ASIC, next quarter guidance",
+      "source_url": "https://finance.yahoo.com/quote/GFS",
+      "meta": {
+        "ticker": "GFS",
+        "subsector": "AI semiconductors",
+        "date_confirmed": true,
+        "eps_estimate": 0.59094,
+        "revenue_estimate": 2003506390.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.53,
+        "last_eps_estimate": 0.51203
+      }
+    },
+    {
+      "date": "2027-02-10",
+      "category": "earnings",
+      "title": "Cisco Systems Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "CSCO"
+      ],
+      "watch": "Optical comms/CPO, AI-era bandwidth demand, network equipment orders",
+      "source_url": "https://finance.yahoo.com/quote/CSCO",
+      "meta": {
+        "ticker": "CSCO",
+        "subsector": "Networking / optical",
+        "date_confirmed": true,
+        "eps_estimate": 1.34579,
+        "revenue_estimate": 18162232460.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-10-31",
+        "last_eps_actual": 1.4,
+        "last_eps_estimate": 1.32481
+      }
+    },
+    {
+      "date": "2027-02-10",
+      "category": "earnings",
+      "title": "Vertiv Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "VRT"
+      ],
+      "watch": "AI server orders & revenue, power/cooling demand",
+      "source_url": "https://finance.yahoo.com/quote/VRT",
+      "meta": {
+        "ticker": "VRT",
+        "subsector": "Servers / power / cooling",
+        "date_confirmed": true,
+        "eps_estimate": 2.28833,
+        "revenue_estimate": 4488780850.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 2.21,
+        "last_eps_estimate": 1.82366
+      }
+    },
+    {
+      "date": "2027-02-10",
+      "category": "earnings",
+      "title": "Generac Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "GNRC"
+      ],
+      "watch": "AI server orders & revenue, power/cooling demand",
+      "source_url": "https://finance.yahoo.com/quote/GNRC",
+      "meta": {
+        "ticker": "GNRC",
+        "subsector": "Servers / power / cooling",
+        "date_confirmed": true,
+        "eps_estimate": 2.63819,
+        "revenue_estimate": 1402561590.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 2.54,
+        "last_eps_estimate": 2.42828
+      }
+    },
+    {
+      "date": "2027-02-10",
+      "category": "earnings",
+      "title": "HubSpot Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "HUBS"
+      ],
+      "watch": "AI software ARR, NRR, platform expansion, valuation",
+      "source_url": "https://finance.yahoo.com/quote/HUBS",
+      "meta": {
+        "ticker": "HUBS",
+        "subsector": "AI software / security / data",
+        "date_confirmed": true,
+        "eps_estimate": 3.86473,
+        "revenue_estimate": 946975160.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 3.81,
+        "last_eps_estimate": 3.27304
+      }
+    },
+    {
+      "date": "2027-02-10",
+      "category": "earnings",
+      "title": "AppLovin Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "APP"
+      ],
+      "watch": "AI software ARR, NRR, platform expansion, valuation",
+      "source_url": "https://finance.yahoo.com/quote/APP",
+      "meta": {
+        "ticker": "APP",
+        "subsector": "AI software / security / data",
+        "date_confirmed": true,
+        "eps_estimate": 5.07164,
+        "revenue_estimate": 2391189960.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 4.3,
+        "last_eps_estimate": 4.03057
       }
     }
   ]
