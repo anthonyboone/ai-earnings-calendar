@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27",
-  "today": "2026-12-27",
+  "generated": "2026-12-28",
+  "today": "2026-12-28",
   "events": [
     {
       "date": "2027-01-07",
@@ -1452,6 +1452,126 @@
         "last_quarter": "2026-09-30",
         "last_eps_actual": 4.3,
         "last_eps_estimate": 4.03057
+      }
+    },
+    {
+      "date": "2027-02-11",
+      "category": "earnings",
+      "title": "Applied Materials Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "AMAT"
+      ],
+      "watch": "Equipment orders, WFE capex, exports to China",
+      "source_url": "https://finance.yahoo.com/quote/AMAT",
+      "meta": {
+        "ticker": "AMAT",
+        "subsector": "Semiconductor equipment",
+        "date_confirmed": true,
+        "eps_estimate": 4.36824,
+        "revenue_estimate": 11121643790.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-10-31",
+        "last_eps_actual": 4.16,
+        "last_eps_estimate": 4.0544
+      }
+    },
+    {
+      "date": "2027-02-11",
+      "category": "earnings",
+      "title": "Nebius Group Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "NBIS"
+      ],
+      "watch": "GPU compute supply, customer concentration, contract backlog",
+      "source_url": "https://finance.yahoo.com/quote/NBIS",
+      "meta": {
+        "ticker": "NBIS",
+        "subsector": "AI cloud / GPU",
+        "date_confirmed": true,
+        "eps_estimate": -0.86,
+        "revenue_estimate": 1204957290.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": -0.13,
+        "last_eps_estimate": -1.238
+      }
+    },
+    {
+      "date": "2027-02-11",
+      "category": "earnings",
+      "title": "Datadog Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "DDOG"
+      ],
+      "watch": "AI software ARR, NRR, platform expansion, valuation",
+      "source_url": "https://finance.yahoo.com/quote/DDOG",
+      "meta": {
+        "ticker": "DDOG",
+        "subsector": "AI software / security / data",
+        "date_confirmed": true,
+        "eps_estimate": 0.69624,
+        "revenue_estimate": 1201370000.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.81,
+        "last_eps_estimate": 0.64093
+      }
+    },
+    {
+      "date": "2027-02-11",
+      "category": "earnings",
+      "title": "Twilio Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "TWLO"
+      ],
+      "watch": "AI software ARR, NRR, platform expansion, valuation",
+      "source_url": "https://finance.yahoo.com/quote/TWLO",
+      "meta": {
+        "ticker": "TWLO",
+        "subsector": "AI software / security / data",
+        "date_confirmed": true,
+        "eps_estimate": 1.55676,
+        "revenue_estimate": 1604299790.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 1.65,
+        "last_eps_estimate": 1.4683
+      }
+    },
+    {
+      "date": "2027-02-11",
+      "category": "earnings",
+      "title": "JFrog Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "FROG"
+      ],
+      "watch": "AI software ARR, NRR, platform expansion, valuation",
+      "source_url": "https://finance.yahoo.com/quote/FROG",
+      "meta": {
+        "ticker": "FROG",
+        "subsector": "AI software / security / data",
+        "date_confirmed": true,
+        "eps_estimate": 0.29434,
+        "revenue_estimate": 184646140.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 0.32,
+        "last_eps_estimate": 0.23221
       }
     }
   ]
