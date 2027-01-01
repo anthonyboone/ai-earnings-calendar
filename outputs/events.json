@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01",
-  "today": "2027-01-01",
+  "generated": "2027-01-02",
+  "today": "2027-01-02",
   "events": [
     {
       "date": "2027-01-07",
@@ -42,8 +42,8 @@
         "ticker": "TSM",
         "subsector": "AI semiconductors",
         "date_confirmed": true,
-        "eps_estimate": 5.1641,
-        "revenue_estimate": 1711868195920.0,
+        "eps_estimate": 5.16754,
+        "revenue_estimate": 1710430617840.0,
         "revenue_currency": "TWD",
         "last_quarter": "2026-09-30",
         "last_eps_actual": 4.6,
@@ -342,8 +342,8 @@
         "ticker": "INTC",
         "subsector": "AI semiconductors",
         "date_confirmed": true,
-        "eps_estimate": 0.24892,
-        "revenue_estimate": 15617278600.0,
+        "eps_estimate": 0.24889,
+        "revenue_estimate": 15619348560.0,
         "revenue_currency": "USD",
         "last_quarter": "2026-09-30",
         "last_eps_actual": 0.52,
@@ -1572,6 +1572,54 @@
         "last_quarter": "2026-09-30",
         "last_eps_actual": 0.32,
         "last_eps_estimate": 0.23221
+      }
+    },
+    {
+      "date": "2027-02-16",
+      "category": "earnings",
+      "title": "Axcelis Technologies Earnings",
+      "importance": 3,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "ACLS"
+      ],
+      "watch": "Equipment orders, WFE capex, exports to China",
+      "source_url": "https://finance.yahoo.com/quote/ACLS",
+      "meta": {
+        "ticker": "ACLS",
+        "subsector": "Semiconductor equipment",
+        "date_confirmed": true,
+        "eps_estimate": 1.504,
+        "revenue_estimate": 275089670.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-09-30",
+        "last_eps_actual": 1.26,
+        "last_eps_estimate": 1.106
+      }
+    },
+    {
+      "date": "2027-02-16",
+      "category": "earnings",
+      "title": "Palo Alto Networks Earnings",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "",
+      "tickers": [
+        "PANW"
+      ],
+      "watch": "AI software ARR, NRR, platform expansion, valuation",
+      "source_url": "https://finance.yahoo.com/quote/PANW",
+      "meta": {
+        "ticker": "PANW",
+        "subsector": "AI software / security / data",
+        "date_confirmed": true,
+        "eps_estimate": 1.02785,
+        "revenue_estimate": 3546277760.0,
+        "revenue_currency": "USD",
+        "last_quarter": "2026-10-31",
+        "last_eps_actual": 1.05,
+        "last_eps_estimate": 0.97032
       }
     }
   ]
